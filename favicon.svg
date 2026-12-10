@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#1a1917"/>
+  <rect x="0" y="56" width="64" height="8" fill="#b84a2c"/>
+  <!-- Crisp geometric brutalist MK -->
+  <path fill="#f2ede2" d="M8 15h5.6l6.4 12.2L26.4 15H32v29h-5.4V24.8L20 36.4l-6.6-11.6V44H8V15z"/>
+  <path fill="#f2ede2" d="M37 15h5.6v12.4L50.8 15h6.6l-9.6 13.8L57.8 44h-6.8l-7.2-11.4-1.2 1.7V44H37V15z"/>
+</svg>
