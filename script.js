@@ -650,8 +650,16 @@ burgerBtn?.addEventListener("click", () => {
   burgerBtn.setAttribute("aria-expanded", String(isOpen));
 });
 
-nav?.querySelectorAll(".nav__link").forEach((link) => {
+nav?.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", closeMobileMenu);
+});
+
+document.addEventListener("click", (event) => {
+  if (!nav?.classList.contains("is-open")) return;
+  const target = event.target;
+  if (target instanceof Node && !nav.contains(target) && !burgerBtn?.contains(target)) {
+    closeMobileMenu();
+  }
 });
 
 // =========================
