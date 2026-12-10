@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mykhailo Kindratko — IT Student specializing in Web Development (HTML, CSS, JS, PHP, SQL) and Python programming in Moss, Norway." />
+  <title>Mykhailo Kindratko — IT Student &amp; Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Hard-edge scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Back to top">
+        <span class="logo__mark" aria-hidden="true">MK</span>
+        <span class="logo__text">MYKHAILO KINDRATKO</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#about" class="nav__link" data-i18n="nav.about">01. About</a>
+        <a href="#skills" class="nav__link" data-i18n="nav.skills">02. Skills</a>
+        <a href="#projects" class="nav__link" data-i18n="nav.projects">03. Projects</a>
+        <a href="#experience" class="nav__link" data-i18n="nav.experience">04. Experience</a>
+        <a href="#contact" class="nav__link" data-i18n="nav.contact">05. Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language between English and Norwegian" title="Switch language (EN / NO)">
+          <span class="lang-btn__opt is-active" data-lang-opt="en">EN</span>
+          <span class="lang-btn__sep">/</span>
+          <span class="lang-btn__opt" data-lang-opt="no">NO</span>
+        </button>
+
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="cv_mykhailo_kindratko.pdf" download="Mykhailo_Kindratko_CV.pdf" class="btn btn--sm btn--primary header__cta" data-i18n="cta.cvShort">CV (PDF) &darr;</a>
+
+        <button class="burger" id="burgerBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="badge">
+            <span class="badge__dot"></span>
+            <span data-i18n="hero.badge">STATUS: SEEKING IT INTERNSHIP // MOSS, NO</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span data-i18n="hero.titleLine1">IT STUDENT BUILDING</span>
+            <span class="title-highlight" data-i18n="hero.titleLine2">WEB &amp; PYTHON</span>
+          </h1>
+
+          <p class="hero__subtitle" data-i18n="hero.subtitle">
+            I'm Mykhailo Kindratko, a Vg2 Information Technology student at Kirkeparken High School in Moss.
+            Focused on practical web development (HTML, CSS, JS, PHP, SQL) and Python programming.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary" data-i18n="hero.btnProjects">View Projects &rarr;</a>
+            <a href="cv_mykhailo_kindratko.pdf" download="Mykhailo_Kindratko_CV.pdf" class="btn btn--olive" data-i18n="hero.btnCv">Download CV (PDF) &darr;</a>
+            <a href="#contact" class="btn btn--ghost" data-i18n="hero.btnContact">Get in Touch</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__value">VG2</span>
+              <span class="stat__label" data-i18n="stats.school">IT · Kirkeparken vgs</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">10</span>
+              <span class="stat__label" data-i18n="stats.repos">Public GitHub Repos</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">03</span>
+              <span class="stat__label" data-i18n="stats.langs">Languages · UA / EN / NO</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Raw Brutalist Spec / Code Block -->
+        <div class="hero__visual reveal">
+          <div class="code-card">
+            <div class="code-card__bar">
+              <div class="code-card__dots">
+                <span class="dot dot--clay"></span>
+                <span class="dot dot--ochre"></span>
+                <span class="dot dot--olive"></span>
+              </div>
+              <span class="code-card__file">FILE://PROFILE.PY</span>
+            </div>
+            <pre class="code-card__body"><code><span class="c-line"><span class="c-ln">01</span><span class="c-var">developer</span> = {</span>
+<span class="c-line"><span class="c-ln">02</span>  <span class="c-key">"name"</span>: <span class="c-str">"Mykhailo Kindratko"</span>,</span>
+<span class="c-line"><span class="c-ln">03</span>  <span class="c-key">"role"</span>: <span class="c-str">"IT Student · Web &amp; Python"</span>,</span>
+<span class="c-line"><span class="c-ln">04</span>  <span class="c-key">"location"</span>: <span class="c-str">"Moss, Norway"</span>,</span>
+<span class="c-line"><span class="c-ln">05</span>  <span class="c-key">"born"</span>: <span class="c-str">"15.04.2006"</span>,</span>
+<span class="c-line"><span class="c-ln">06</span>  <span class="c-key">"stack"</span>: [</span>
+<span class="c-line"><span class="c-ln">07</span>    <span class="c-str">"HTML / CSS / JS"</span>,</span>
+<span class="c-line"><span class="c-ln">08</span>    <span class="c-str">"PHP &amp; SQL"</span>,</span>
+<span class="c-line"><span class="c-ln">09</span>    <span class="c-str">"Python &amp; Git"</span></span>
+<span class="c-line"><span class="c-ln">10</span>  ],</span>
+<span class="c-line"><span class="c-ln">11</span>  <span class="c-key">"seeking_internship"</span>: <span class="c-bool">True</span></span>
+<span class="c-line"><span class="c-ln">12</span>}</span></code></pre>
+            <div class="code-card__foot">
+              <span>[PYTHON 3]</span>
+              <span>[59.43°N 10.65°E]</span>
+              <span>[READY]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Structural Spec Strip -->
+    <div class="spec-strip" aria-hidden="true">
+      <div class="container spec-strip__inner">
+        <span>INDEX // PORTFOLIO 2026</span>
+        <span>KIRKEPARKEN VGS · MOSS</span>
+        <span>HTML · CSS · JS · PHP · SQL · PYTHON · GIT</span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow" data-i18n="about.eyebrow">[01] ABOUT</span>
+          <h2 class="section__title" data-i18n="about.title">DEDICATED IT STUDENT &amp; BUILDER</h2>
+        </div>
+
+        <div class="about__top">
+          <!-- Brutalist Portrait Dossier Card -->
+          <aside class="portrait-card reveal">
+            <div class="portrait-card__bar">
+              <span>ID // MK-2006</span>
+              <span data-i18n="about.photoTag">VERIFIED</span>
+            </div>
+            <div class="portrait-card__media">
+              <img src="portrait.jpg" alt="Portrait of Mykhailo Kindratko" class="portrait-card__img" width="220" height="220" />
+            </div>
+            <div class="portrait-card__meta">
+              <strong>Mykhailo Kindratko</strong>
+              <span data-i18n="about.photoRole">IT Student · Moss, Norway</span>
+              <a href="cv_mykhailo_kindratko.pdf" target="_blank" rel="noopener noreferrer" class="portrait-card__cv" data-i18n="about.openCv">Open Full CV (PDF) &nearr;</a>
+            </div>
+          </aside>
+
+          <div class="about__text reveal">
+            <p data-i18n="about.p1">
+              I am an engaged and eager-to-learn Vg2 Information Technology student at Kirkeparken High School
+              (Kirkeparken videregående skole) in Moss, Norway. I have a strong passion for IT, especially
+              web development with HTML, CSS, JavaScript, and PHP alongside Python programming.
+            </p>
+            <p data-i18n="about.p2">
+              In my spare time, I actively work on my own IT projects to sharpen my practical skills across code,
+              databases, and networking. I am currently looking for an exciting internship opportunity at an IT company
+              where I can contribute, learn from experienced engineers, and grow professionally.
+            </p>
+          </div>
+        </div>
+
+        <div class="about__cards reveal">
+          <article class="info-card info-card--clay">
+            <span class="info-card__num">01</span>
+            <h3 data-i18n="about.c1Title">Web Development</h3>
+            <p data-i18n="about.c1Desc">Building responsive, structured websites and interactive applications using HTML, CSS, JavaScript, and PHP.</p>
+          </article>
+          <article class="info-card info-card--olive">
+            <span class="info-card__num">02</span>
+            <h3 data-i18n="about.c2Title">Programming &amp; Data</h3>
+            <p data-i18n="about.c2Desc">Writing clean Python scripts, CLI tools, and apps backed by structured SQL databases and Git version control.</p>
+          </article>
+          <article class="info-card info-card--ochre">
+            <span class="info-card__num">03</span>
+            <h3 data-i18n="about.c3Title">IT &amp; Networking</h3>
+            <p data-i18n="about.c3Desc">Hands-on school experience with network architecture in Cisco Packet Tracer as well as media editing in Premiere Pro.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow" data-i18n="skills.eyebrow">[02] SKILLS &amp; LANGUAGES</span>
+          <h2 class="section__title" data-i18n="skills.title">TOOLS, CODE &amp; LANGUAGES</h2>
+        </div>
+
+        <div class="skills__grid">
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title"><span>A //</span> <span class="skill-group__label" data-i18n="skills.g1">Web &amp; Programming</span></h3>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">PHP</span>
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title"><span>B //</span> <span class="skill-group__label" data-i18n="skills.g2">Tools &amp; Infrastructure</span></h3>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">Cisco Packet Tracer</span>
+              <span class="tag">Adobe Premiere Pro</span>
+              <span class="tag">VS Code</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title"><span>C //</span> <span class="skill-group__label" data-i18n="skills.g3">Languages</span></h3>
+            <div class="tags">
+              <span class="tag tag--accent" data-i18n="skills.langUa">Ukrainian — Native</span>
+              <span class="tag tag--olive" data-i18n="skills.langEn">English — Fluent</span>
+              <span class="tag tag--ochre" data-i18n="skills.langNo">Norwegian — Fluent / Good</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <span class="section__eyebrow" data-i18n="projects.eyebrow">[03] PROJECTS</span>
+            <h2 class="section__title" data-i18n="projects.title">PERSONAL IT WORK</h2>
+          </div>
+
+          <div class="filters" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn is-active" type="button" data-filter="all" data-i18n="projects.fAll">All (10)</button>
+            <button class="filter-btn" type="button" data-filter="web" data-i18n="projects.fWeb">Web &amp; JS</button>
+            <button class="filter-btn" type="button" data-filter="python" data-i18n="projects.fPython">Python &amp; CLI</button>
+            <button class="filter-btn" type="button" data-filter="games" data-i18n="projects.fGames">Games</button>
+          </div>
+        </div>
+
+        <div class="projects__grid" id="projectsGrid">
+          <!-- Project 1: CV-Builder -->
+          <article class="project-card reveal" data-category="web" data-project-id="cv-builder">
+            <a class="project-card__cover cover--clay" href="https://github.com/kindratkomisha-gif/CV-Builder" target="_blank" rel="noopener noreferrer" aria-label="Open CV-Builder repository on GitHub">
+              <span class="cover__plate">PRJ-01</span>
+              <div class="cover__mockup" aria-hidden="true">
+                <div class="mockup__row">
+                  <span class="mockup__pill"></span>
+                  <span class="mockup__pill mockup__pill--short"></span>
+                </div>
+                <div class="mockup__cols">
+                  <div class="mockup__col"><span></span><span></span></div>
+                  <div class="mockup__col"><span></span><span></span></div>
+                  <div class="mockup__col"><span></span></div>
+                </div>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.cv-builder.meta">WEB APP · JAVASCRIPT</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/CV-Builder" target="_blank" rel="noopener noreferrer">CV-Builder</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.cv-builder.desc">
+                A web application for creating, customizing, and exporting structured CVs and resumes directly from the browser.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="cv-builder" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/CV-Builder" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: cpu-mem-usage -->
+          <article class="project-card reveal" data-category="python" data-project-id="cpu-mem-usage">
+            <a class="project-card__cover cover--olive" href="https://github.com/kindratkomisha-gif/cpu-mem-usage" target="_blank" rel="noopener noreferrer" aria-label="Open cpu-mem-usage repository on GitHub">
+              <span class="cover__plate">PRJ-02</span>
+              <div class="cover__mockup cover__mockup--code" aria-hidden="true">
+                <span>$ python monitor.py</span>
+                <span>CPU: 18.4% [||||....]</span>
+                <span>RAM: 6.2 / 16.0 GB</span>
+                <span>STATUS: REAL-TIME</span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.cpu-mem-usage.meta">PYTHON CLI · MONITORING</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/cpu-mem-usage" target="_blank" rel="noopener noreferrer">CPU &amp; Memory Usage</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.cpu-mem-usage.desc">
+                Lightweight cross-platform Python CLI utility that monitors CPU load and physical memory in real time with a custom terminal loading animation.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">Python</span>
+                <span class="tag">CLI</span>
+                <span class="tag">System Tools</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="cpu-mem-usage" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/cpu-mem-usage" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: cross-platform-file-finder -->
+          <article class="project-card reveal" data-category="python" data-project-id="cross-platform-file-finder">
+            <a class="project-card__cover cover--ochre" href="https://github.com/kindratkomisha-gif/cross-platform-file-finder" target="_blank" rel="noopener noreferrer" aria-label="Open cross-platform-file-finder repository on GitHub">
+              <span class="cover__plate">PRJ-03</span>
+              <div class="cover__mockup cover__mockup--code" aria-hidden="true">
+                <span>$ find_files.py --ext .py</span>
+                <span>EXCLUDE: node_modules</span>
+                <span>FILTER: modified &lt; 7d</span>
+                <span>FOUND: 24 MATCHES</span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.cross-platform-file-finder.meta">PYTHON CLI · AUTOMATION</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/cross-platform-file-finder" target="_blank" rel="noopener noreferrer">Cross-Platform File Finder</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.cross-platform-file-finder.desc">
+                Cross-platform Python CLI script for searching files across the filesystem with directory exclusion rules and time-based filtering.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">Python</span>
+                <span class="tag">CLI</span>
+                <span class="tag">Filesystem</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="cross-platform-file-finder" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/cross-platform-file-finder" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: clicker-game -->
+          <article class="project-card reveal" data-category="games" data-project-id="clicker-game">
+            <a class="project-card__cover cover--clay" href="https://github.com/kindratkomisha-gif/clicker-game" target="_blank" rel="noopener noreferrer" aria-label="Open clicker-game repository on GitHub">
+              <span class="cover__plate">PRJ-04</span>
+              <div class="cover__mockup" aria-hidden="true">
+                <div class="mockup__chart">
+                  <span style="height: 28%"></span>
+                  <span style="height: 44%"></span>
+                  <span style="height: 58%"></span>
+                  <span style="height: 74%"></span>
+                  <span style="height: 86%"></span>
+                  <span style="height: 98%"></span>
+                </div>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.clicker-game.meta">BROWSER GAME · JS</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/clicker-game" target="_blank" rel="noopener noreferrer">Clicker Game</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.clicker-game.desc">
+                Interactive browser clicker game website featuring incremental score progression, responsive controls, and dynamic JavaScript state updates.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="clicker-game" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/clicker-game" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: rock-paper-scissors-game -->
+          <article class="project-card reveal" data-category="games" data-project-id="rock-paper-scissors-game">
+            <a class="project-card__cover cover--olive" href="https://github.com/kindratkomisha-gif/rock-paper-scissors-game" target="_blank" rel="noopener noreferrer" aria-label="Open rock-paper-scissors-game repository on GitHub">
+              <span class="cover__plate">PRJ-05</span>
+              <div class="cover__mockup" aria-hidden="true">
+                <div class="mockup__row">
+                  <span class="mockup__pill"></span>
+                  <span class="mockup__pill mockup__pill--short"></span>
+                </div>
+                <div class="mockup__cols">
+                  <div class="mockup__col"><span></span></div>
+                  <div class="mockup__col"><span></span></div>
+                  <div class="mockup__col"><span></span></div>
+                </div>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.rock-paper-scissors-game.meta">BROWSER GAME · JS</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/rock-paper-scissors-game" target="_blank" rel="noopener noreferrer">Rock Paper Scissors</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.rock-paper-scissors-game.desc">
+                Interactive Rock Paper Scissors web application with a clean interface, instant round evaluation, and live player-vs-computer score tracking.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="rock-paper-scissors-game" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/rock-paper-scissors-game" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: kalkulator -->
+          <article class="project-card reveal" data-category="web" data-project-id="kalkulator">
+            <a class="project-card__cover cover--ochre" href="https://github.com/kindratkomisha-gif/kalkulator" target="_blank" rel="noopener noreferrer" aria-label="Open kalkulator repository on GitHub">
+              <span class="cover__plate">PRJ-06</span>
+              <div class="cover__mockup cover__mockup--code" aria-hidden="true">
+                <span>&gt; 128 * 4 + 64</span>
+                <span>= 576</span>
+                <span>[7][8][9][/]</span>
+                <span>[4][5][6][*]</span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.kalkulator.meta">WEB UTILITY · JS</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/kalkulator" target="_blank" rel="noopener noreferrer">Kalkulator</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.kalkulator.desc">
+                Browser-based calculator built with JavaScript, delivering crisp arithmetic handling, clean button layout, and instant display feedback.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="kalkulator" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/kalkulator" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7: download-organizer -->
+          <article class="project-card reveal" data-category="python" data-project-id="download-organizer">
+            <a class="project-card__cover cover--clay" href="https://github.com/kindratkomisha-gif/download-organizer" target="_blank" rel="noopener noreferrer" aria-label="Open download-organizer repository on GitHub">
+              <span class="cover__plate">PRJ-07</span>
+              <div class="cover__mockup cover__mockup--code" aria-hidden="true">
+                <span>SCAN: ~/Downloads</span>
+                <span>-&gt; /Images (14 files)</span>
+                <span>-&gt; /Docs (8 files)</span>
+                <span>-&gt; /Archives (5 files)</span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.download-organizer.meta">PYTHON · AUTOMATION</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/download-organizer" target="_blank" rel="noopener noreferrer">Download Organizer</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.download-organizer.desc">
+                Python automation tool that scans messy download directories and automatically routes files into organized folders by category.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">Python</span>
+                <span class="tag">Automation</span>
+                <span class="tag">OS / Pathlib</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="download-organizer" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/download-organizer" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8: file-sorting -->
+          <article class="project-card reveal" data-category="python" data-project-id="file-sorting">
+            <a class="project-card__cover cover--olive" href="https://github.com/kindratkomisha-gif/file-sorting" target="_blank" rel="noopener noreferrer" aria-label="Open file-sorting repository on GitHub">
+              <span class="cover__plate">PRJ-08</span>
+              <div class="cover__mockup cover__mockup--code" aria-hidden="true">
+                <span>$ python sort_files.py</span>
+                <span>.pdf -&gt; Documents/</span>
+                <span>.png -&gt; Images/</span>
+                <span>SORTED: COMPLETE</span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.file-sorting.meta">PYTHON · FILE UTILITY</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/file-sorting" target="_blank" rel="noopener noreferrer">File Sorting by Extension</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.file-sorting.desc">
+                Automated Python file organizer that detects file extensions and sorts local directories into a clean, maintainable folder structure.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">Python</span>
+                <span class="tag">Automation</span>
+                <span class="tag">CLI</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="file-sorting" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/file-sorting" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 9: JS-HTML-CSS-practice -->
+          <article class="project-card reveal" data-category="web" data-project-id="js-html-css-practice">
+            <a class="project-card__cover cover--ochre" href="https://github.com/kindratkomisha-gif/JS-HTML-CSS-practice" target="_blank" rel="noopener noreferrer" aria-label="Open JS-HTML-CSS-practice repository on GitHub">
+              <span class="cover__plate">PRJ-09</span>
+              <div class="cover__mockup" aria-hidden="true">
+                <div class="mockup__row">
+                  <span class="mockup__pill"></span>
+                  <span class="mockup__pill mockup__pill--short"></span>
+                </div>
+                <div class="mockup__cols">
+                  <div class="mockup__col"><span></span><span></span></div>
+                  <div class="mockup__col"><span></span></div>
+                  <div class="mockup__col"><span></span><span></span></div>
+                </div>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.js-html-css-practice.meta">FRONTEND · STUDY LAB</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/JS-HTML-CSS-practice" target="_blank" rel="noopener noreferrer">JS / HTML / CSS Practice</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.js-html-css-practice.desc">
+                Repository of JavaScript scripts, HTML &amp; CSS websites, and responsive front-end mini-projects created throughout IT studies.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="js-html-css-practice" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/JS-HTML-CSS-practice" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 10: python-practice -->
+          <article class="project-card reveal" data-category="python" data-project-id="python-practice">
+            <a class="project-card__cover cover--clay" href="https://github.com/kindratkomisha-gif/python-practice" target="_blank" rel="noopener noreferrer" aria-label="Open python-practice repository on GitHub">
+              <span class="cover__plate">PRJ-10</span>
+              <div class="cover__mockup cover__mockup--code" aria-hidden="true">
+                <span>def solve(tasks):</span>
+                <span>  return [t for t in tasks]</span>
+                <span># Vg2 IT Study Scripts</span>
+                <span>TESTS: PASSED</span>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <div class="project-card__meta" data-i18n="p.python-practice.meta">PYTHON · STUDY LAB</div>
+              <h3 class="project-card__title">
+                <a href="https://github.com/kindratkomisha-gif/python-practice" target="_blank" rel="noopener noreferrer">Python Practice</a>
+              </h3>
+              <p class="project-card__desc" data-i18n="p.python-practice.desc">
+                Collection of Python scripts, logic exercises, and small programming projects built during IT coursework and independent practice.
+              </p>
+              <div class="tags tags--sm">
+                <span class="tag">Python</span>
+                <span class="tag">Scripts</span>
+                <span class="tag">Git</span>
+              </div>
+              <div class="project-card__footer">
+                <button class="link-btn" type="button" data-open-modal="python-practice" data-i18n="projects.details">Details &rarr;</button>
+                <a class="repo-btn" href="https://github.com/kindratkomisha-gif/python-practice" target="_blank" rel="noopener noreferrer" data-i18n="projects.repoBtn">GitHub Repo &nearr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects__more" id="projectsMore">
+          <button class="btn btn--ghost" id="toggleProjectsBtn" type="button" aria-expanded="false">Show More Projects (+7) &darr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow" data-i18n="exp.eyebrow">[04] EXPERIENCE &amp; EDUCATION</span>
+          <h2 class="section__title" data-i18n="exp.title">WORK &amp; STUDIES LOG</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <div class="timeline__date" data-i18n="exp.e1Date">06/2026 — PRESENT</div>
+            <div class="timeline__content">
+              <h3 data-i18n="exp.e1Role">On-Call Store Associate (Tilkallingsvikar)</h3>
+              <p class="timeline__company" data-i18n="exp.e1Org">SPAR // Work Experience</p>
+              <p data-i18n="exp.e1Desc">
+                Continued as an on-call employee following a successful work placement. Reliable team member handling
+                customer service, daily store operations, and flexible shift coverage.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__date">10/2025 — 05/2026</div>
+            <div class="timeline__content">
+              <h3 data-i18n="exp.e2Role">Work Placement (Praksis)</h3>
+              <p class="timeline__company" data-i18n="exp.e2Org">SPAR // Work Experience</p>
+              <p data-i18n="exp.e2Desc">
+                Completed an eight-month practical placement developing strong workplace discipline, communication in
+                Norwegian, customer care, and teamwork in a fast-paced retail environment.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__date" data-i18n="exp.e3Date">08/2025 — PRESENT</div>
+            <div class="timeline__content">
+              <h3 data-i18n="exp.e3Role">Vg2 Information Technology</h3>
+              <p class="timeline__company" data-i18n="exp.e3Org">Kirkeparken videregående skole // Moss, Norway</p>
+              <p data-i18n="exp.e3Desc">
+                Upper secondary specialization in Information Technology covering web development (HTML, CSS, JavaScript,
+                PHP), SQL databases, Python programming, Git workflows, and computer networking.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <span class="section__eyebrow" data-i18n="contact.eyebrow">[05] CONTACT</span>
+            <h2 class="section__title" data-i18n="contact.title">LET'S CONNECT</h2>
+            <p class="contact__desc" data-i18n="contact.desc">
+              Looking for an eager and reliable IT intern in Moss or nearby? Reach out by email, phone, or the form below.
+            </p>
+
+            <div class="contact__channels">
+              <div class="channel">
+                <span class="channel__label" data-i18n="contact.emailLabel">EMAIL</span>
+                <div class="channel__row">
+                  <a href="mailto:kindratkomisha@gmail.com" class="channel__value" id="emailValue">kindratkomisha@gmail.com</a>
+                  <button class="copy-btn" id="copyEmailBtn" type="button" data-i18n="contact.copyBtn">COPY</button>
+                </div>
+              </div>
+
+              <div class="channel">
+                <span class="channel__label" data-i18n="contact.phoneLabel">PHONE</span>
+                <div class="channel__row">
+                  <a href="tel:+4746247752" class="channel__value">+47 462 47 752</a>
+                </div>
+              </div>
+
+              <div class="channel">
+                <span class="channel__label" data-i18n="contact.linksLabel">GITHUB, CV &amp; ADDRESS</span>
+                <div class="socials">
+                  <a href="https://github.com/kindratkomisha-gif" target="_blank" rel="noopener noreferrer" class="social-link social-link--btn">GitHub: @kindratkomisha-gif &nearr;</a>
+                  <a href="cv_mykhailo_kindratko.pdf" download="Mykhailo_Kindratko_CV.pdf" class="social-link social-link--btn social-link--olive" data-i18n="contact.cvBtn">Download CV (PDF) &darr;</a>
+                  <span class="social-link">H.A Reinerts gata 20, 1524 Moss</span>
+                  <span class="social-link">DOB: 15.04.2006</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm" data-recipient="kindratkomisha@gmail.com" novalidate>
+            <div class="form__header" data-i18n="form.header">DIRECT MESSAGE // EMAIL DISPATCH</div>
+
+            <div class="form__group">
+              <label for="name" data-i18n="form.nameLabel">YOUR NAME</label>
+              <input type="text" id="name" name="name" placeholder="Name or Company" data-i18n-placeholder="form.namePh" required />
+            </div>
+
+            <div class="form__group">
+              <label for="email" data-i18n="form.emailLabel">EMAIL</label>
+              <input type="email" id="email" name="email" placeholder="you@company.no" data-i18n-placeholder="form.emailPh" required />
+            </div>
+
+            <div class="form__group">
+              <label for="message" data-i18n="form.msgLabel">MESSAGE</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write about an IT internship, project, or opportunity..." data-i18n-placeholder="form.msgPh" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" data-i18n="form.submit">Send via Email &rarr;</button>
+            <p class="form__note" data-i18n="form.note">Opens your email client pre-addressed to kindratkomisha@gmail.com with your message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> MYKHAILO KINDRATKO // MOSS, NORWAY</p>
+      <a href="#top" class="footer__top" data-i18n="footer.top">BACK TO TOP &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" aria-label="Close modal" data-close-modal>&times;</button>
+      <span class="modal__category" id="modalCategory"></span>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <p class="modal__desc" id="modalDesc"></p>
+      <ul class="modal__features" id="modalFeatures"></ul>
+      <div class="tags tags--sm" id="modalTags"></div>
+      <div class="modal__actions">
+        <a href="https://github.com/kindratkomisha-gif" class="btn btn--primary" id="modalRepo" target="_blank" rel="noopener noreferrer" data-i18n="modal.openGithub">Open on GitHub &nearr;</a>
+        <a href="#contact" class="btn btn--ghost" id="modalDemo" data-close-modal data-i18n="modal.discuss">Discuss Project</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
